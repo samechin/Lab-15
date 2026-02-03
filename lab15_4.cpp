@@ -18,4 +18,12 @@ int main(){
 	return 0;
 }
 
-//Do not modify source code above this line
+void shuffle(int &a, int &b, int &c, int &d) {
+    int *arr[] = {&a, &b, &c, &d};
+    for (int i = 3; i > 0; i--) {
+        int j = rand() % (i + 1);
+        int temp = *arr[i];
+        *arr[i] = *arr[j];
+        *arr[j] = temp;
+    }
+}
